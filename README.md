@@ -579,3 +579,4 @@ Jianye Xu, Yousef Sayed, and Bassam Alrifaee, "Safeguarding Multi-Agent Reinforc
 
 ## Acknowledgments
 This research was supported by the Bundesministerium für Digitales und Verkehr (German Federal Ministry for Digital and Transport) within the project "Harmonizing Mobility" (grant number 19FS2035A).
+Computations were performed with computing resources granted by RWTH Aachen University under project rwth1763.
