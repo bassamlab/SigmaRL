@@ -408,7 +408,7 @@ Jianye Xu, Omar Sobhy, and Bassam Alrifaee, "XP-MARL: Auxiliary Prioritization i
 
 ### 3. MTV-Based CBF
 <div>
-Jianye Xu and Bassam Alrifaee, "Learning-Based Control Barrier Function with Provably Safe Guarantees: Reducing Conservatism with Heading-Aware Safety Margin," <i>In European Control Conference (ECC)</i>, 2024.
+Jianye Xu and Bassam Alrifaee, "A Learning-Based Control Barrier Function for Car-Like Robots: Toward Less Conservative Collision Avoidance," <i>2025 European Control Conference (ECC), 2025, pp. 988-995, doi: 10.23919/ECC65951.2025.11187043</i>.
 
 <a href="https://arxiv.org/abs/2411.08999" target="_blank"><img src="https://img.shields.io/badge/-Preprint-b31b1b?logo=arXiv"> </a>[![Jump to Fig. 3](https://img.shields.io/badge/Jump%20to-Fig.%203-blue)](#fig-mtv-based-cbf)
 </div>
